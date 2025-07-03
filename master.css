@@ -1,0 +1,74 @@
+body{
+    direction: rtl;
+    margin: 0;
+    margin-top: -20px;
+    font-family: "OFL.txt",sans-serif;
+    font-weight: 500;
+    font-style: italic;
+    height: 100vh;
+}
+.content{
+    
+    background-image: url('mosque.jpg');
+    background-size: cover;
+    position: relative;
+}
+.content .overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, .6);
+    z-index: 1;
+}
+select{
+    position: relative;
+    z-index: 1;
+    width: 135px;
+    background: transparent;
+    color:  white;
+    font-size: 22px;
+    padding: 10px;
+    margin-right: 50px;
+    margin-top: 31px;
+    margin-bottom: 0;
+    direction: rtl;
+    text-align: right;
+    font-weight: bold;
+    border: 1px solid white;
+    outline: none;
+    border-radius: 20px;
+}
+select option{
+    background: transparent;
+    color: rgba(5, 4, 5, 0.849);
+}
+.content h2{
+    position: relative;
+    color: #fff;
+    padding:50px 50px 0 0;
+    z-index: 1000;
+}
+.times-adhan{
+    color: #fff;
+    padding: 40px;
+    max-height: 75vh;
+    margin: 10px;
+    font-size: 20px;
+    position: relative;
+    z-index: 2;
+}
+.times-adhan div{
+    background: linear-gradient(76deg, #0e428345, #5383a545);
+    margin: 10px 20px;
+    padding: 20px 40px;
+    border-radius: 22px;
+    width: 25%;
+}
+#date-info{
+    position: relative;
+    z-index: 1;
+    color:white; padding-right:50px;
+}
+    
